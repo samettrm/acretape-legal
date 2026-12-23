@@ -25,8 +25,8 @@
 <table>
 <tr><td>Account (optional)</td><td>If you sign in with Google or Apple: your email address and the sign-in identifier from that provider. Measuring and saving work without an account.</td></tr>
 <tr><td>Sync (optional, AcreTape Pro)</td><td>If you are signed in and turn on sync: your saved measurements (points, area, names, groups, notes and marked points — not photos) are stored in your account so they appear on your other devices. Only you can read them.</td></tr>
-<tr><td>Purchases</td><td>Payments are handled by Google Play; we never see your card. RevenueCat keeps the status of your AcreTape Pro purchase, linked to an anonymous app user ID (or your account ID if you are signed in) and a random installation ID.</td></tr>
-<tr><td>App usage statistics</td><td>A random installation ID created by the app, app version, Android version, device type (phone or tablet), device model, country (from the network or your device's region setting), language, and in-app events such as “measurement saved”, “PDF created” or “paywall viewed”, plus whether the app crashed. This contains no names, notes, coordinates or email addresses. We use it to count users, understand which features are used and fix problems. It is never used for advertising.</td></tr>
+<tr><td>Purchases</td><td>Payments are handled by Google Play or Apple; we never see your card. RevenueCat keeps the status of your AcreTape Pro purchase, linked to an anonymous app user ID (or your account ID if you are signed in) and a random installation ID.</td></tr>
+<tr><td>App usage statistics</td><td>A random installation ID created by the app, app version, Android or iOS version, device type (phone or tablet), device model, country (from the network or your device's region setting), language, and in-app events such as “measurement saved”, “PDF created” or “paywall viewed”, plus whether the app crashed. This contains no names, notes, coordinates or email addresses. We use it to count users, understand which features are used and fix problems. It is never used for advertising.</td></tr>
 <tr><td>Update notifications</td><td>If you allow notifications: a push token, app version and language, used only to tell you that a new version is available.</td></tr>
 <tr><td>Map tiles and Mapbox telemetry</td><td>Maps are provided by Mapbox. To draw the map your device requests map tiles from Mapbox. The Mapbox SDK also sends unidentified location and usage data to Mapbox (“Mapbox Telemetry”). You can turn this off at any time: tap the <strong>ⓘ</strong> button on the map and choose the telemetry setting.</td></tr>
 </table>
@@ -35,9 +35,9 @@
 <table>
 <tr><td>Supabase</td><td>Stores accounts, synced measurements and usage statistics. Servers in the European Union (Frankfurt).</td></tr>
 <tr><td>RevenueCat</td><td>Manages the status of AcreTape Pro purchases.</td></tr>
-<tr><td>Google Play</td><td>App distribution, payments and in-app updates.</td></tr>
+<tr><td>Google Play / Apple</td><td>App distribution, payments and in-app updates.</td></tr>
 <tr><td>Google / Apple sign-in</td><td>Only if you choose to sign in.</td></tr>
-<tr><td>Sentry</td><td>Receives crash and error reports (error type, app and Android version, device model, a random installation ID) so we can fix problems. No names, notes, coordinates or email addresses. Servers in the European Union (Frankfurt).</td></tr>
+<tr><td>Sentry</td><td>Receives crash and error reports (error type, app and Android or iOS version, device model, a random installation ID) so we can fix problems. No names, notes, coordinates or email addresses. Servers in the European Union (Frankfurt).</td></tr>
 <tr><td>Expo (push service)</td><td>Delivers update notifications.</td></tr>
 <tr><td>Mapbox</td><td>Map tiles and telemetry, see section 2.</td></tr>
 </table>
